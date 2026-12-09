@@ -4,3 +4,5 @@ file 1--- line 3
 file 1--- line 4
 
 this is new line from global repository
+
+New line from local
